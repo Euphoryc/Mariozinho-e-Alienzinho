@@ -22,14 +22,11 @@
 
 <a href="docs/README.md"> Documentação </a>
 
-
 # Apresentação
 
-<a href="presentation/README.md"> Apresentação </a>
-
-https://drive.google.com/file/d/1rAkNLJYwur7cJ7EZPE-zQ-NkgAr-wQxy/view?usp=sharing
-
-https://drive.google.com/file/d/1jEZGO16OqRKc6uqm8Fo4ry2_cZSX8ppO/view?usp=sharing
+* [Documentação da Apresentação](presentation/README.md)
+* [Mariozinho](https://drive.google.com/file/d/1rAkNLJYwur7cJ7EZPE-zQ-NkgAr-wQxy/view?usp=sharing)
+* [Alienzinho](https://drive.google.com/file/d/1jEZGO16OqRKc6uqm8Fo4ry2_cZSX8ppO/view?usp=sharing)
 
 
 # Código
