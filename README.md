@@ -8,7 +8,7 @@
 
 ## Integrantes
 
-- João Rubens (Euphoryc - jrubensleonidas@hotmail.com)
+- João Rubens Rodrigues Leônidas (Euphoryc - jrubensleonidas@hotmail.com)
 
 ## Professor
 
@@ -26,6 +26,7 @@
 # Apresentação
 
 <a href="presentation/README.md"> Apresentação </a>
+https://drive.google.com/file/d/1rAkNLJYwur7cJ7EZPE-zQ-NkgAr-wQxy/view?usp=sharing
 
 
 # Código
