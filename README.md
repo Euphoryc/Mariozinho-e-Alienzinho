@@ -24,6 +24,8 @@
 
 # Apresentação
 
+Os projetos abaixo foram desenvolvidos com base nos vídeos de referência disponibilizados pelo professor durante a entrega:
+
 * [Documentação da Apresentação](presentation/README.md)
 * [Mariozinho](https://drive.google.com/file/d/1rAkNLJYwur7cJ7EZPE-zQ-NkgAr-wQxy/view?usp=sharing)
 * [Alienzinho](https://drive.google.com/file/d/1jEZGO16OqRKc6uqm8Fo4ry2_cZSX8ppO/view?usp=sharing)
@@ -33,3 +35,9 @@
 
 <a href="src/README.md"> Código Fonte</a>
 
+# Referências
+
+Vídeos de apoio utilizados como base para a modelagem dos projetos:
+
+* [Tutorial / Vídeo de referência - Mariozinho](https://www.youtube.com/watch?v=GYdLnqJ2qbg)
+* [Tutorial / Vídeo de referência - Alienzinho](https://www.youtube.com/watch?v=EZxDA8nEHuA)
